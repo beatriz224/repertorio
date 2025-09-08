@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(165, 197, 240);
+    padding: 10px;
+}
+img{
+     width: 20vh;
+     height: 30vh;
+     border-radius: 5px;
+}
+p{
+    word-break:normal;
+}
